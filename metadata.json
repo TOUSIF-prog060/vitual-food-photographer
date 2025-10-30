@@ -1,0 +1,5 @@
+{
+  "name": "Virtual Food Photographer",
+  "description": "An AI-powered tool for restaurant owners to generate stunning, realistic food photography from their text-based menus. Users can select various photographic styles and even edit the generated images with simple text prompts.",
+  "requestFramePermissions": []
+}
